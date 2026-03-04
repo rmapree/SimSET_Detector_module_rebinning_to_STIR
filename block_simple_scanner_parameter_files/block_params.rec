@@ -1,0 +1,215 @@
+############################################################################
+#
+#  Block parameter file: BGO.blocparms (clean 9x9 grid)
+#  Comments: 4.5 cm span in Y and Z (−2.25..+2.25), 0.5 cm pitch, 81 crystals
+#
+############################################################################
+
+# Reference point inside the block (centre)
+REAL block_reference_x = 0
+REAL block_reference_y = 0
+REAL block_reference_z = 0
+
+# Physical block size around the reference
+REAL block_x_minimum = -2
+REAL block_x_maximum =  2  # 2.5 cm radial depth
+REAL block_y_minimum = -2.5
+REAL block_y_maximum = 2.5   # 4.5 cm tangential width
+REAL block_z_minimum = -1.89
+REAL block_z_maximum = 1.89 # 4.5 cm axial height
+
+
+# Exactly one radial layer
+INT  block_num_layers = 1
+
+# Exactly one layer entry
+NUM_ELEMENTS_IN_LIST block_layer_info_list = 5
+
+REAL           block_layer_inner_x   = -2
+                       # (must be == to outer x of previous layer)
+
+REAL           block_layer_outer_x   = 2
+
+NUM_ELEMENTS_IN_LIST    block_layer_num_y_changes = 8 
+
+        REAL           block_layer_y_change  = -1.9444444444444444
+        REAL           block_layer_y_change  = -1.3888888888888888
+        REAL           block_layer_y_change  = -0.8333333333333333
+        REAL           block_layer_y_change  = -0.2777777777777777
+        REAL           block_layer_y_change  = 0.2777777777777777
+        REAL           block_layer_y_change  = 0.8333333333333335
+        REAL           block_layer_y_change  = 1.3888888888888893
+        REAL           block_layer_y_change  = 1.9444444444444446
+
+NUM_ELEMENTS_IN_LIST    block_layer_num_z_changes = 5
+
+        REAL           block_layer_z_change  = -1.2599999999999998
+        REAL           block_layer_z_change  = -0.6299999999999999
+        REAL           block_layer_z_change  = 2.220446049250313e-16
+        REAL           block_layer_z_change  = 0.6300000000000001
+        REAL           block_layer_z_change  = 1.26
+
+# This has 54 crystals
+NUM_ELEMENTS_IN_LIST block_layer_material_elements = 54
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
+    NUM_ELEMENTS_IN_LIST block_material_info_list = 2
+      INT  block_material_index = 18
+      BOOL block_material_is_active = TRUE
